@@ -1,0 +1,116 @@
+body {
+  font-family: 'Roboto', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fdfdfb;
+  color: #2c2c2c;
+  scroll-behavior: smooth;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5em 3em;
+  background-color: white;
+  border-bottom: 1px solid #ddd;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8em;
+  letter-spacing: 2px;
+}
+nav ul {
+  display: flex;
+  gap: 1.5em;
+  list-style: none;
+}
+nav a {
+  text-decoration: none;
+  color: #444;
+  transition: color 0.3s;
+}
+nav a:hover {
+  color: #a0845c;
+}
+.hero {
+  text-align: center;
+  padding: 6em 1em;
+  background: linear-gradient(to bottom, #f4f1eb, #ffffff);
+  font-family: 'Playfair Display', serif;
+}
+.hero h2 {
+  font-size: 2.5em;
+}
+section {
+  max-width: 1000px;
+  margin: 4em auto;
+  padding: 0 2em;
+}
+h3 {
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 0.5em;
+  margin-bottom: 1em;
+}
+.plans {
+  display: flex;
+  justify-content: center;
+  gap: 2em;
+  flex-wrap: wrap;
+}
+.plan {
+  border: 1px solid #ddd;
+  padding: 1.5em;
+  border-radius: 12px;
+  background: #fff;
+  width: 280px;
+  box-shadow: 0 5px 10px rgba(0,0,0,0.05);
+  transition: transform 0.3s;
+}
+.plan:hover {
+  transform: translateY(-5px);
+}
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1em;
+}
+.gallery-grid img {
+  width: 100%;
+  border-radius: 12px;
+  transition: transform 0.4s ease-in-out;
+}
+.gallery-grid img:hover {
+  transform: scale(1.05);
+}
+footer {
+  text-align: center;
+  padding: 2em;
+  background: #f4f1eb;
+  color: #555;
+}
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 1s ease, transform 1s ease;
+}
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+#toggle-lang {
+  border: none;
+  background: #a0845c;
+  color: white;
+  padding: 0.4em 0.8em;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+#toggle-lang:hover {
+  background: #8b704d;
+}

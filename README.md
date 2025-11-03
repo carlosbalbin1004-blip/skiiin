@@ -1,0 +1,1 @@
+SKIINBOX - paquete bilingue listo para GitHub Pages. Subir todo en rama main y activar Pages.
